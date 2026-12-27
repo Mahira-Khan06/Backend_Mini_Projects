@@ -1,0 +1,7 @@
+{
+  "name": "practice11",
+  "private": true,
+  "scripts": {
+    "dev": "docker compose up --build"
+  }
+}

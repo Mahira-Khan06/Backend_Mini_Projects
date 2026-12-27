@@ -1,0 +1,22 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server","--appendonly","yes"]
+    volumes: ["data:/data"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+  api:
+    build:
+      context: ..
+      dockerfile: 10_Docker_Basics/Dockerfile
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      REDIS_URL: redis://redis:6379
+    depends_on:
+      redis:
+        condition: service_healthy
+volumes:
+  data:

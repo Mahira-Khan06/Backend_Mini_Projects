@@ -1,0 +1,7 @@
+{
+  "name": "db",
+  "private": true,
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env index.js"
+  }
+}

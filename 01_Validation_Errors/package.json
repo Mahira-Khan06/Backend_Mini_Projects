@@ -1,0 +1,7 @@
+{
+  "name": "validate err",
+  "private": true,
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env index.js"
+  }
+}

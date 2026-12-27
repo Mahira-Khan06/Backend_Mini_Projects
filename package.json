@@ -1,0 +1,34 @@
+{
+  "name": "backend-mini-projects",
+  "private": true,
+  "scripts": {
+    "test": "jest --runInBand",
+    "check": "node smoke.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^6.9.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "graphql": "^17.1.0",
+    "helmet": "^9.0.0",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "sharp": "^0.35.6",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
+  },
+  "devDependencies": {
+    "autocannon": "^9.0.0",
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  }
+}

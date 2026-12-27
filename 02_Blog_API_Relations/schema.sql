@@ -1,0 +1,7 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE users(id INTEGER PRIMARY KEY,name TEXT UNIQUE NOT NULL);
+CREATE TABLE posts(id INTEGER PRIMARY KEY, author INTEGER REFERENCES users,body TEXT NOT NULL);
+CREATE TABLE comments(id INTEGER PRIMARY KEY,post INTEGER REFERENCES posts,author INTEGER REFERENCES users,body TEXT NOT NULL);
+CREATE TABLE likes(post INTEGER REFERENCES posts,author INTEGER REFERENCES users,PRIMARY KEY(post,author));
+CREATE INDEX by_author ON posts(author,id);
+CREATE INDEX by_post ON comments(post,id);
