@@ -11,7 +11,7 @@ services:
   api:
     build:
       context: ..
-      dockerfile: 10_Docker_Basics/Dockerfile
+      dockerfile: 04_Docker_Basics/Dockerfile
     ports: ["127.0.0.1:3000:3000"]
     environment:
       REDIS_URL: redis://redis:6379

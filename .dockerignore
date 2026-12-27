@@ -2,7 +2,7 @@
 !package*.json
 !shared/
 !shared/*.js
-!10_Docker_Basics/
-!10_Docker_Basics/index.js
-!bonus_21_Docker_Compose_CI/
-!bonus_21_Docker_Compose_CI/index.js
+!04_Docker_Basics/
+!04_Docker_Basics/index.js
+!11_Docker_Compose_CI/
+!11_Docker_Compose_CI/index.js

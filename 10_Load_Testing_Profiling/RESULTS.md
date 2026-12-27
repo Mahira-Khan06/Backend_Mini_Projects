@@ -7,6 +7,6 @@ Autocannon sent four concurrent requests for three seconds per case to the same 
 | Table scan | 372.67 | 10.22 ms |
 | Unique index lookup | 4,186.34 | 0.33 ms |
 
-EXPLAIN QUERY PLAN showed a full scan for every request without the index. The unique index lets SQLite look up a code directly. Project 04 already uses a primary key for this reason. The benchmark removes it only in its own temporary database.
+EXPLAIN QUERY PLAN showed a full scan for every request without the index. The unique index lets SQLite look up a code directly. The shared test API uses a primary key for this reason. The benchmark removes it only in its own temporary database.
 
 This single local comparison runs the indexed case second, so warm-up may contribute. Results vary by machine.

@@ -1,10 +1,9 @@
-process.env.DB_FILE = ':memory:'
 jest.mock('node:crypto', () => ({
   ...jest.requireActual('node:crypto'),
   randomBytes: () => Buffer.alloc(9),
 }))
 const request = require('supertest')
-const { app, finish, db } = require('../04_URL_Shortener')
+const { finish, db } = require('../links-fixture')
 const api = request(finish())
 afterAll(() => db.close())
 test('create, follow and count a link', async () => {

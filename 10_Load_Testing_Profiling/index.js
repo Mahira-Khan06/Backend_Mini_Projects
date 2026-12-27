@@ -1,6 +1,5 @@
 const autocannon = require('autocannon')
-process.env.DB_FILE = ':memory:'
-const { app, db, finish } = require('../04_URL_Shortener')
+const { db, finish } = require('../links-fixture')
 // Model the lookup without the primary key, then restore a unique index.
 db.exec(`DROP TABLE links;
 CREATE TABLE links(code TEXT,url TEXT,clicks INTEGER DEFAULT 0);

@@ -1,7 +1,0 @@
-{
-  "name": "ltp",
-  "private": true,
-  "scripts": {
-    "dev": "node --env-file-if-exists=.env index.js"
-  }
-}
