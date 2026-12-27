@@ -1,7 +1,7 @@
 // In-memory Express routes for the integration tests and local benchmark only.
 const { DatabaseSync } = require('node:sqlite')
 const { randomBytes } = require('node:crypto')
-const { app, z, finish } = require('./api')({
+const { app, z, finish } = require('./shared/api')({
   limit: 1000000,
 })
 
